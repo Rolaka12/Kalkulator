@@ -35,57 +35,57 @@ public class MainActivity extends AppCompatActivity {
                     if(id-2131230825 == 10){
                         tekst = "";
                         text.setText("");
-                    }else if(id-2131230825 == 11){//dodawanie
-                        liczba1 = Integer.parseInt(tekst);
+                    }else if(id-2131230825 == 11){//po wcisnieciu przycisku dodawania
+                        liczba1 = Integer.parseInt(tekst);//przypisanie wartosci do zmiennej liczba1 z textView
                         dodawanie = true;
-                        text.setText("+");
-                        tekst = "";
-                    }else if(id-2131230825 == 12){//dzielenie
+                        text.setText("+");//wyswietlenie znaku odpowiadajacemu dzialaniu
+                        tekst = "";//wyzerowanie zmiennej pobierajacej liczby z przyciskow
+                    }else if(id-2131230825 == 12){//po wcisnieciu przycisku dzielenia
                         liczba1 = Integer.parseInt(tekst);
                         dzielenie = true;
                         text.setText("/");
                         tekst = "";
-                    }else if(id-2131230825 == 13){//mnozenie
+                    }else if(id-2131230825 == 13){//po wcisnieciu przycisku mnozenia
                         liczba1 = Integer.parseInt(tekst);
                         mnozenie = true;
                         text.setText("*");
                         tekst = "";
-                    }else if(id-2131230825 == 14){//odejmowanie
+                    }else if(id-2131230825 == 14){//po wcisnieciu przycisku odejmowania
                         liczba1 = Integer.parseInt(tekst);
                         odejmowanie = true;
                         text.setText("-");
                         tekst = "";
-                    }else if(id-2131230825 == 16){
-                        liczba2 = Integer.parseInt(tekst);
-                        if(dodawanie){
+                    }else if(id-2131230825 == 16){//po wcisnieciu przycisku "="
+                        liczba2 = Integer.parseInt(tekst);//przypisanie wartosci do zmiennej liczba2 z textView
+                        if(dodawanie){//sprawdzenie czy uzytkownik wybral dzialanie dodawania
                             double suma = liczba1 + liczba2;
-                            text.setText("=" + suma);
-                            liczba1 = 0;
+                            text.setText("=" + suma);//wyswietlenie wyniku do textView
+                            liczba1 = 0;//wyzerowanie zmiennych
                             liczba2 = 0;
-                            dodawanie = false;
-                        } else if (odejmowanie) {
+                            dodawanie = false;//usuniecie wybranego dzialania
+                        } else if (odejmowanie) {//sprawdzenie czy uzytkownik wybral dzialanie odejmowania
                             double roznica = liczba1 - liczba2;
                             text.setText("=" + roznica);
                             liczba1 = 0;
                             liczba2 = 0;
                             odejmowanie = false;
-                        } else if (mnozenie) {
+                        } else if (mnozenie) {//sprawdzenie czy uzytkownik wybral dzialanie mnozenia
                             double iloczyn = liczba1 * liczba2;
                             text.setText("=" + iloczyn);
                             liczba1 = 0;
                             liczba2 = 0;
                             mnozenie = false;
-                        } else if (dzielenie) {
+                        } else if (dzielenie) {//sprawdzenie czy uzytkownik wybral dzialanie dzielenia
                             double iloraz = liczba1/liczba2;
                             text.setText("=" + iloraz);
                             liczba1 = 0;
                             liczba2 = 0;
                             dzielenie = false;
                         }
-                        tekst = "";
+                        tekst = "";//wyzerowanie zmiennej pobierajacej liczby z przyciskow
                     }else{
-                        tekst+=id-2131230825;
-                        text.setText(tekst);
+                        tekst+=id-2131230825;//przypisanie liczby z przycisku do zmiennej tekst
+                        text.setText(tekst);//wyswietlenie tej liczby w textView
                     }
                 });
             }
